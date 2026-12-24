@@ -1,0 +1,13 @@
+age <- c(1, 5, 15, 20, 50, 80)
+upper <- c(5, 15, 20, 50, 80, 110)
+f <- c(200, 450, 300, 1500, 700, 44)
+
+cf <- cumsum(f)
+N <- sum(f)
+i <- which(cf >= N/2)[1]
+
+median <- age[i] + ((N/2 - cf[i-1]) / f[i]) * 
+          (upper[i] - age[i])
+
+cat("Median Class:", age[i], "-", upper[i], "\n")
+cat("Approximate Median:", median)

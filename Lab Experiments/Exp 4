@@ -1,0 +1,18 @@
+AvgSpeed <- c(60,65,70,55,80,75,68,72,58)
+TotalTime <- c(5.0,4.6,4.3,5.5,3.8,4.0,4.4,4.2,5.2)
+
+sd1 <- sd(AvgSpeed)
+var1 <- var(AvgSpeed)
+cv1 <- (sd1 / mean(AvgSpeed)) * 100
+
+sd2 <- sd(TotalTime)
+var2 <- var(TotalTime)
+cv2 <- (sd2 / mean(TotalTime)) * 100
+
+print(sd1)
+print(var1)
+print(cv1)
+
+print(sd2)
+print(var2)
+print(cv2)

@@ -1,0 +1,19 @@
+
+x <- c(100, 70, 60, 90, 90)
+
+
+mean_x <- mean(x)
+sd_x <- sqrt(mean((x - mean_x)^2))
+z1 <- (x - mean_x) / sd_x
+print(z1)
+
+
+mad_x <- mean(abs(x - mean_x))
+z2 <- (x - mean_x) / mad_x
+print(z2)
+
+age <- 35
+mean_age <- 46.44
+sd_age <- 12.94
+z3 <- (age - mean_age) / sd_age
+print(z3)

@@ -1,0 +1,15 @@
+
+x <- c(-986, 217, -45, 756, 305, 99, 1200)
+
+j <- ceiling(log10(max(abs(x)) + 1))
+scaled <- x / (10^j)
+
+
+result <- data.frame(Original = x, Scaled = scaled)
+print(result)
+
+age <- 35
+scaled_age <- age / (10^j)
+
+age_result <- data.frame(Original_Age = age, Scaled_Age = scaled_age)
+print(age_result)

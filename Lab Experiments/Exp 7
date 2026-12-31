@@ -1,0 +1,13 @@
+minmax <- function(x, min, max) {
+  return((x - min) / (max - min))
+}
+
+data <- c(200, 300, 400, 600, 1000)
+result <- minmax(data, 200, 1000)
+print(result)
+
+age <- minmax(35, 23, 61)
+print(age)
+
+value <- minmax(80000, 50000, 100000)
+print(value)
